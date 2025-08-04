@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editar Producto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <form id="formEditar" class="form-card">
+    <h2>Editar Producto</h2>
+
+    <div class="form-group">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" name="nombre" required />
+    </div>
+
+    <div class="form-group">
+      <label for="tipo">Tipo</label>
+      <select id="tipo" name="tipo" required>
+        <option value="mate">Mate</option>
+        <option value="yerba">Yerba</option>
+        <option value="accesorio">Accesorio</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="precio">Precio</label>
+      <input type="number" id="precio" name="precio" required />
+    </div>
+
+    <div class="form-group">
+      <label for="foto">URL de la Foto</label>
+      <input type="url" id="foto" name="foto" required />
+    </div>
+
+    <button type="submit" class="btn-submit">Editar Producto</button>
+    <button class="btn btn-delete" onclick="location.href='/admin/productos/'" >Volver</button>
+    <div id="mensaje" class="error-message"></div>
+  </form>
+
+  <button class="btn-logout" id="btn-logout">
+    Cerrar Sesión
+  </button>
+
+  <script src="index.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+Tuvimos que hacer un front de administración nuevo porque eran muchos los conflictos que daba Angular y los redirect de express.
+
+
+Hay un usuario registrado y es el siguiente:
+
+nombre: admin
+contraseña: admin
+
+
+De igual forma se puede registrar un nuevo usuario.
